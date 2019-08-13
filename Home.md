@@ -8,6 +8,7 @@ Welcome to the SPIRV-LLVM-Translator wiki!
 * Insert the following config
   * Note: deploy.branch must match with the chosen branch
   * Note: `TRAVIS_TAG` will be used for the release on github.
+  * Note: This is a **draft** release.
 ```
 before_deploy:
   - echo ${TRAVIS_COMMIT} > ../install/version.txt;
@@ -27,13 +28,12 @@ deploy:
   draft: true
 ```
 
-* Click "Trigger custom build"
+* Click "Trigger custom build" and wait while the first two builds complete.
 * Go to https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases. A "Draft" release should be created there by travis.
   * Make sure built artifacts are attached.
 * Edit the release as needed.
   * Set the branch
   * Provide meaningful title for the release
-  * Provide a description.
-
-Create a draft release
-2. Open
+  * Provide a description / release notes.
+* Review the release with the community
+* Once we are happy with the draft, publish it.
