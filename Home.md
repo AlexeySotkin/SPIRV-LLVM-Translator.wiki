@@ -1,12 +1,14 @@
 Welcome to the SPIRV-LLVM-Translator wiki!
 
-# How to upload binaries from travis to a draft release 
+# How to create a release
+## Option 1
+This option allows us to review/test attached binaries before publishing the release.
 * Go to https://travis-ci.org/KhronosGroup/SPIRV-LLVM-Translator
 * Choose "More options" -> "Trigger build"
 * Pick a branch or commit for the release
   * Commit message is irrelevant.
 * Insert the following config
-  * Note: deploy.branch must match with the chosen branch
+  * Note: The branch in `deploy.on` must match with the one picked for the build # (previous item)
   * Note: `TRAVIS_TAG` will be used for the release on github.
   * Note: This is a **draft** release.
 ```
@@ -37,3 +39,15 @@ deploy:
   * Provide a description / release notes.
 * Review the release with the community
 * Once we are happy with the draft, publish it.
+
+## Option 2
+With this option we can create a release right away.
+
+* Go to https://github.com/KhronosGroup/SPIRV-LLVM-Translator/releases.
+* Click "Draft a new release"
+* Edit the release as needed.
+  * Set the branch
+  * Provide meaningful title for the release
+  * Provide a description / release notes.
+  * You might want to mark it as a *pre-release*
+* Click 
